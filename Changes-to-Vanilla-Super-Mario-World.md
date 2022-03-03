@@ -65,6 +65,7 @@ A number of bugs and glitches have been patched out of the original game so they
 - game will no long crash after eating a berry and collecting a Fire Flower at the same time.
 - Mario will no longer remain in a climbing state when being pushed off a rope.
 - the "Time Up!" message will no longer appear when you die in a level with no time limit.
+- throwing held items while spinning and pressing a direction is made consistent
 - you can no longer duplicate a P-Switch with Yoshi by tonguing a pressed switch.
 - clipping into noteblocks or any block in a wall (to get a jump off of it) has been patched out
 - you can no longer go though blocks while using a P-balloon or Lakitu cloud, by holding the left and right buttons simultaneously.
