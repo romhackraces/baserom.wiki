@@ -1,18 +1,23 @@
 Version 4 of the Romhack Races BaseROM has made several changes to the vanilla game via hex edits as well as Quality of Life and bug fix patches that help in creating levels for Kaizo in particular.
 
-## Changes to Graphics
+### Changes to Graphics
 
 A patch has been applied to upload all of Mario's 8x8 tiles that were originally in GFX00.bin via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, this has minimal impact aside from freeing up space for sprite remapping. This will have an effect on how <ario looks in Lunar Magic but will not have any effect in-game.
 
 The graphics for the noteblock and ON/OFF block bounce sprites have been remapped, as well as the 8x8 tiles for Yoshi's tongue and throat, which means there will be no more broken graphics when using these in levels.
 
-Much of the graphics for Big Bush object (in GFX14) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. However the bush tiles are made available as ExGraphics as needed if you desire them in your levels.
+Much of the graphics for Big Bush object (in GFX14) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. However the bush tiles are made available as ExGraphics as needed if you desire them in your levels, see the demo level for an example.
 
-A custom 8x8 font and symbol pack (as seen in the Demo level) has been included in ExGraphics (ExGFXFF) for use as in-level text.
+A custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics (ExGFXFF) for use as in-level text.
 
 Coins of additional colours (green, red and pink) have been included via ExAnimation to be used for indication.
 
-## Block Additions
+**Minor Visual Fixes:**
+- the bottom tiles of the Goal point poles have been fixed
+- the animation frames of the midway have been fixed
+- animated castle stairs/conveyors have been fixed to have bricks
+
+### Block Additions
 
 A handful of commonly used custom blocks have been included in version 4:
 
@@ -26,7 +31,7 @@ A handful of commonly used custom blocks have been included in version 4:
 
 A demonstration of each can be found in the 105 level in the BaseROM itself.
 
-## Sprite Changes
+### Sprite Changes
 
 The classic and upside down Piranha Plant has been restored via hex editing and can be 
 used from the sprite menu as normal without ExGraphics.
@@ -34,7 +39,7 @@ used from the sprite menu as normal without ExGraphics.
 The palette of the double hit shell has been changed so that it appears grey in game, this
 will also affect the green parakoopa.
 
-## Gameplay 
+### Gameplay 
 
 Some minor changes have been made to the game to optimize it for building Kaizo levels:
 
@@ -45,7 +50,7 @@ Some minor changes have been made to the game to optimize it for building Kaizo 
 - Spinning is guaranteed to flip your direction while Mario is cape-flying.
 - the bridge will no longer break in the Reznor fight
 
-## Fixed Bugs & Glitches
+### Fixed Bugs & Glitches
 
 A number of bugs and glitches have been patched out of the original game so they will not impact your levels:
 
