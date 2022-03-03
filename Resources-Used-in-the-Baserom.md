@@ -11,6 +11,7 @@
 - [P-Switch Duplication with Yoshi Fix](https://smwc.me/s/22611) by KevinM
 - [Rollover Fix](https://smwc.me/s/14053) by Noobish Noobsicle
 - [Rope Fix](https://smwc.me/s/8784) by Alcaro
+- Throw Direction Fix - PangeaPanga, AmazingChest
 - [Time Up Fix](https://smwc.me/s/15110) by Alcaro
 - [Walljump/Note Block Glitch Fix v1.6](https://smwc.me/s/19932) by lolcats439
 
