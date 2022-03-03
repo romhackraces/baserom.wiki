@@ -15,7 +15,7 @@ If you do not wish to have your level featured in our collaboration hack, we ask
 
 ## Playtesting
 
-If you aren't already in the level testing server on Discord, you will be sent an invitation to join when it is time to start testing your level. When you join, please post the patch for your level. Within 36 hours, our team of playtesters will test your level and provide feedback and suggested changes to be made, either aesthetically or functionally. 
+If you aren't already in the level testing server on [our Discord](https://discord.com/invite/qPdMAgz), you will be sent an invitation to join when it is time to start testing your level. When you join, please post the patch for your level. Within 36 hours, our team of playtesters will test your level and provide feedback and suggested changes to be made, either aesthetically or functionally. 
 
 We ask that you, as creator, make the changes the testers present as they are presented. We recognize that this is your level, not ours, and we are not trying to take away your creative freedom through our edits. Please understand that our goal is to make the level its best possible version, and we pride ourselves on maintaining a high standard for the levels we feature. 
 
