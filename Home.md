@@ -4,14 +4,14 @@ If you are creating a level for us, or are interested in doing so in the future,
 
 ## Disclaimer
 
-By submitting your level to Romhack Races, you are giving us permission to feature your level in our season collaboration hack that is submitted to SMWCentral. You will be credited as the creator of your level in the submission and within the hack.
+By submitting your level to Romhack Races, you are giving us permission to feature your level any season collaboration hack that would be made by the Romhack Races team and submitted to SMWCentral. You will be credited as the creator of your level in the submission and within the hack.
 
 In order to include the hack within the collaboration, the following guidelines must be followed:
-- Global patches are strictly disallowed. If this an issue, please contact the playtesting team.
-- No more than 6 Map16 pages per level.
-- If you use multiple Map16 pages, please fill one page before creating a new one.
+- Global patches (anything that requires Asar) are strictly disallowed. If this an issue, please contact the playtesting team.
+- No more than **six** Map16 pages per level. If you use multiple Map16 pages, please fill one page fully before creating a new one.
+- If you rebuild the base ROM from scratch not remove any of the applied patches or resources.
 
-If you do not wish to have your level featured in our collaboration hack, we ask that you create a level that you would be comfortable sharing. Additionally, please refrain from using your hack to explicitly promote upcoming or other creative works outside of the weekly race level.
+If you do not wish to have your level featured in our collaboration hack, but still want to create a race level, we ask that you create a level that you would be comfortable sharing. Additionally, please refrain from using your level to explicitly promote upcoming or other creative works outside of the weekly race level.
 
 ## Playtesting
 
@@ -23,7 +23,7 @@ Please do not take our feedback personally - we are very grateful you have taken
 
 ## Revisions
 
-Once the first round of testing is done, we ask that you have your revisions done within 48 hours of receiving feedback. We know that life doesn't stop for Romhack races, and we are more than willing to accommodate if you need extra time. That said, the sooner you are able to make changes, the sooner you can get further feedback from testers. 
+Once the first round of testing is done, we ask that you have your revisions done within 48 hours of receiving feedback. We know that life doesn't stop for Romhack Races, and we are more than willing to accommodate if you need extra time. That said, the sooner you are able to make changes, the sooner you can get further feedback from testers. 
 
 While we are always trying to defer to you as the creator, there may be instances where the playtesters feel that specific revisions are necessary in order to feature the level as a race. In those instances, playtesters may provide edits on their own for you to note. If you refuse to make a revision that a consensus of playtesters feel is necessary, we reserve the right to not feature your level on Romhack Races.
 
@@ -32,6 +32,6 @@ Ideally, we aim to have your level finalized and ready to go at least 24 hours p
 
 ## Submitting Your Level
 
-When playtesting is complete, please LOCK your level in Lunar Magic before sending it to us for distribution. Beyond your level patch, please take any customizations you have made to your level (music, blocks, sprites, uberASM, etc.) and package them in a ZIP file once the level is finalized. 
+When playtesting is complete, please LOCK your level in Lunar Magic before sending it to us for distribution. If you are intending to make your level available for any future Romhack Races compilation hack, beyond your level patch, please take any customizations you have made to your level (music, blocks, sprites, uberASM, etc.) and package them in a ZIP file once the level is finalized. 
 
 If you have any questions about the playtesting process, please ask within the playtesting server.
