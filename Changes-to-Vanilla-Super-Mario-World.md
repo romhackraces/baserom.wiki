@@ -1,4 +1,4 @@
-Version 4 of the Romhack Races BaseROM has made several changes to the vanilla game via hex edits as well as Quality of Life and bug fix patches that help in creating levels for Kaizo in particular.
+Version 4 of the Romhack Races baserom has made several changes to the vanilla game via hex edits as well as Quality of Life and bug fix patches that help in creating levels for Kaizo in particular.
 
 ### Changes to Graphics
 
@@ -29,7 +29,7 @@ A handful of commonly used custom blocks have been included in version 4:
 - a block that breaks when a thrown sprite hits it
 - an instant death block, even when Mario is on Yoshi or has a powerup
 
-A demonstration of each can be found in the 105 level in the BaseROM itself.
+A demonstration of each can be found in the 105 level in the baserom itself.
 
 ### Sprite Changes
 
