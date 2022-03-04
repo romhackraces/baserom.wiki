@@ -2,7 +2,7 @@ Version 4 of the Romhack Races baserom has made several changes to the vanilla g
 
 ### Changes to Graphics
 
-A patch has been applied to upload all of Mario's 8x8 tiles that were originally in GFX00.bin via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, this has minimal impact aside from freeing up space for sprite remapping. This will have an effect on how <ario looks in Lunar Magic but will not have any effect in-game.
+A patch has been applied to upload all of Mario's 8x8 tiles that were originally in GFX00.bin via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, this has minimal impact aside from freeing up space for sprite remapping. This will have an effect on how Mario looks in Lunar Magic but will not have any effect in-game.
 
 The graphics for the noteblock and ON/OFF block bounce sprites have been remapped, as well as the 8x8 tiles for Yoshi's tongue and throat, which means there will be no more broken graphics when using these in levels.
 

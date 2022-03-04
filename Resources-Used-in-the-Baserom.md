@@ -34,3 +34,4 @@
 - [GPS V1.4.21](https://smwc.me/s/25810) by TheBiob, p4plus2
 - [Lunar Magic 3.31](https://smwc.me/s/26916) by FuSoYa
 - [UberASM Tool 1.4](https://smwc.me/s/19982) by Vitor Vilela
+- [Pixi 1.32](https://smwc.me/s/26026) by JackTheSpades, Tattletale and Atari2.0
