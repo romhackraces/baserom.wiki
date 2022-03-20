@@ -10,7 +10,7 @@ This page will go into detail about how to use each of those.
 
 When you run the `@build_baserom.bat` script (by double-clicking it in File Explorer) you will be given a menu in the Command Prompt with a list of build options for your hack:
 
-![Build baserom command prompt](https://i.imgur.com/uwUxcK1.png)
+![Build baserom command prompt](https://i.imgur.com/dg0hkMe.png)
 
 The build options are pretty straightforward as they are just automated actions of the commonly used toolsthat are done when making a Super Mario World hack.
 
@@ -42,7 +42,7 @@ This will create a BPS patch of your hack using FLIPS for ease of distributing y
 
 Like the above, when you run the `@build_baserom.bat` script you will be given a menu in the Command Prompt with a list of backup options for your hack:
 
-![Baserom Backup Scripts](https://i.imgur.com/r1H40ii.png)
+![Baserom Backup Scripts](https://i.imgur.com/N9Bse5X.png)
 
 #### 1. Export all modified Levels to files
 
@@ -64,7 +64,7 @@ Basically this just makes a copy of your hack's ROM file in the `Backups` folder
 
 Like the above, when you run the `@restore_from_backup.bat` script you will be given a menu in the Command Prompt with a list of restore options for your hack:
 
-![Baserom Restore Script](https://i.imgur.com/rlJbiO5.png)
+![Baserom Restore Script](https://i.imgur.com/KU9I9C1.png)
 
 #### 1. Create fresh rom out of baserom patch
 
