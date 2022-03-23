@@ -2,6 +2,12 @@ Version 4 of the Romhack Races baserom has made several changes to the vanilla g
 
 ## Graphics Changes & Additions
 
+### Map16 Additions
+
+Page 02 of Map16 has several common tiles laid out in a readable way as well as the included custom blocks with their graphics and other global graphics. While it is still [advisable to construct levels using the Lunar Magic "Objects" menu](https://www.smwcentral.net/?p=viewthread&t=104943) these tiles are here for your convenience.
+
+![page 02 of Map16](https://i.imgur.com/AnzY3Ou.png)
+
 ### Extended Tiles for Mario
 
 [A patch has been applied](https://smwc.me/s/26002) to upload all of Mario's 8x8 tiles that were originally in `GFX00.bin` via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, the benefit has been to free up space in SP1 that allowed for some sprite remapping. This will have an effect on how Mario looks in Lunar Magic (shown below) but will not have any effect in-game.
