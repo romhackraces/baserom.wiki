@@ -1,4 +1,10 @@
-Version 4 of the Romhack Races baserom has made several changes to the vanilla game via patches and hex edits that are either to provide quality of life changes, bug fixes or accommodate Kaizo level design.
+Version 4 of the Romhack Races baserom has made several changes to the vanilla game via patches and hex edits that are either to provide quality of life changes, bug fixes or accommodate ease of level-building.
+
+## Demo Level
+
+Yoshi's Island 1 (level 105 in Lunar Magic) has been replaced with a Demo level that shows off or explains the custom blocks and advice for constructing your level.
+
+[![demo level](https://i.imgur.com/RePyw71.png)](https://i.imgur.com/RePyw71.png)
 
 ## Graphics Changes & Additions
 
