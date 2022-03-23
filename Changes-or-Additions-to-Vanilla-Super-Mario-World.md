@@ -1,6 +1,6 @@
 Version 4 of the Romhack Races baserom has made several changes to the vanilla game via patches and hex edits that are either to provide quality of life changes, bug fixes or accommodate Kaizo level design.
 
-## Changes & Additions to Graphics
+## Graphics Changes & Additions
 
 ### Extended Tiles for Mario
 
