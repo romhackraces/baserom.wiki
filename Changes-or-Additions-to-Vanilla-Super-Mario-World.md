@@ -1,6 +1,6 @@
 Version 4 of the Romhack Races baserom has made several changes to the vanilla game via patches and hex edits that are either to provide quality of life changes, bug fixes or accommodate Kaizo level design.
 
-## Changes to Graphics
+## Changes & Additions to Graphics
 
 ### Extended Tiles for Mario
 
@@ -16,13 +16,17 @@ The graphics for the note block and ON/OFF block bounce sprites have been remapp
 
 ### Global Blocks
 
-Much of the graphics for Big Bush object (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. The bush tiles are made available as ExGraphics as needed if you desire them in your levels (see the demo level for an example).
+Much of the graphics for Big Bush object (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. The bush tiles are available as ExGraphics `ExGFXFE` as needed if you desire them in your levels (see the demo level for an example).
 
 ![GFX17 Updates](https://i.imgur.com/DvHRJje.png)
 
-A custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics (ExGFXFF) for use as in-level text.
+### Font
 
-### Minor Visual Fixes
+A custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics `ExGFXFF` for use as in-level text.
+
+![font](https://i.imgur.com/1hkBUFH.png)
+
+### Minor Visual Changes & Fixes
 
 Several minor visual problems and oversights in the vanilla game have been fixed or corrected:
 - the bottom tiles of the Goal point poles have been re-tiled in map16 to appear normal
@@ -36,6 +40,7 @@ Several minor visual problems and oversights in the vanilla game have been fixed
 - the Swooper ceiling and dead Swooper graphics have been fixed
 - an incorrect tile in the keyhole iris effect has been fixed
 - the Erase Game darkening has been removed
+- palette of the double hit shell [has been changed](https://github.com/romhackraces/baserom/blob/main/common/asar/HexEdits.asm#L90) to appears grey in game (this will also affect the green parakoopa). To undo this, change the value in HexEdits.asm and reapply them.
 
 ## Block Additions
 
@@ -55,20 +60,20 @@ A demonstration of each can be found in the 105 level in the baserom itself.
 
 The classic and upside down Piranha Plant has been restored via hex editing and can be used from the sprite menu as normal without the need for ExGraphics.
 
-The palette of the double hit shell [has been changed](https://github.com/romhackraces/baserom/blob/main/common/asar/HexEdits.asm#L90) so that it appears grey in game, this will also affect the green parakoopa.
+![piranha plants](https://i.imgur.com/36VyOFP.png)
 
-## Gameplay 
+## Gameplay Changes
 
 Some minor changes have been made to the game to optimize it for building Kaizo levels:
 
-- Doors have been edited to have larger enterable region which makes them easier to enter.
+- Doors have been edited to have larger enterable region (similar to the boss door).
 - Mario-Sprite interaction has been patched to be every frame (colloquially known as the "Frame Rules" patch).
 - Scrolling with the L/R buttons has been disabled.
 - Midways do not give powerups.
 - Spinning is guaranteed to flip your direction while Mario is cape-flying.
 - the bridge will no longer break in the Reznor fight
 
-### Fixed Bugs & Glitches
+## Fixed Bugs & Glitches
 
 A number of bugs and glitches have been patched out of the original game so they will not impact your levels:
 
