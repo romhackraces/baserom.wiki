@@ -56,15 +56,16 @@ Several minor visual problems and oversights in the vanilla game have been fixed
 
 ## Block Additions
 
-A handful of commonly used custom blocks have been included in version 4:
+![block additions](https://i.imgur.com/s224of6.png)
 
-- directional one-way blocks
+A handful of commonly used custom blocks have been included in version 4, as shown above:
 - blocks that only Mario can pass through
 - blocks that only sprites can pass through
-- a block that silently kills any sprite, including held sprites (warning: this will lock the game if you're in P-balloon)
+- directional one-way blocks
 - ON/OFF blocks, a block that is solid when a switch is ON and not when switch OFF and vice versa
 - a block that breaks when a thrown sprite hits it
-- an instant death block, even when Mario is on Yoshi or has a powerup
+- a block that silently kills any sprite, including held sprites (**Warning: this will lock the game if you're in P-balloon as the balloon is a held sprite.**)
+- an instant death block, even when Mario is on Yoshi or has a powerup.
 
 A demonstration of each can be found in the 105 level in the baserom itself.
 
