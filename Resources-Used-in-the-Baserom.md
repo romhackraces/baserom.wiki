@@ -6,6 +6,7 @@
 - [Feather Autoscroll Freeze Fix](https://smwc.me/s/19333) by Romi
 - [Layer 2 Buoyancy Optimization](https://smwc.me/s/16366) by worldpeace
 - [Line Guide Acts-Like Fix](https://smwc.me/s/23847) by imamelia, worldpeace
+- [Mario's 8x8 Tiles DMA-er](https://smwc.me/s/26002) by Ladida, lx5
 - [No More Sprite Tile Limits v1.2.1](https://smwc.me/s/24816) by Arujus, MathOnNapkins, Tattletale, NoelYoshi, Vitor Vilela, edit1754
 - [P-Balloon and Cloud Clipping Fix](https://smwc.me/s/8771) by lolcats439
 - [P-Switch Duplication with Yoshi Fix](https://smwc.me/s/22611) by KevinM
