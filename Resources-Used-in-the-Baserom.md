@@ -27,6 +27,7 @@
 ## Custom Blocks
 - Basic Mario/Sprite Solid Blocks by AmperSam
 - Basic ON/OFF Blocks by AmperSam
+- Basic Power Up Filter Block by AmperSam
 - Block Breakable by Item by JUMP Team
 - [Hurt / Death Block for Kaizo / Pit Hacks](https://smwc.me/s/27268) by dacin
 - [One-way blocks 1.2](https://smwc.me/s/18158) by HammerBrother
@@ -35,7 +36,7 @@
 - [AddmusicK 1.0.8](https://smwc.me/s/24994) by Kipenal
 - [Asar v1.81](https://smwc.me/s/25953) by Alcaro et al.
 - [Flips v1.31](https://smwc.me/s/11474) by Alcaro
-- [GPS V1.4.21](https://smwc.me/s/25810) by TheBiob, p4plus2
+- [GPS V1.4.3](https://smwc.me/s/29130) by TheBiob, p4plus2
 - [Lunar Magic 3.31](https://smwc.me/s/26916) by FuSoYa
 - [UberASM Tool 1.4](https://smwc.me/s/19982) by Vitor Vilela
 - [Pixi 1.32](https://smwc.me/s/26026) by JackTheSpades, Tattletale and Atari2.0
