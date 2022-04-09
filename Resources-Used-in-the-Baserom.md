@@ -12,9 +12,12 @@
 - [P-Switch Duplication with Yoshi Fix](https://smwc.me/s/22611) by KevinM
 - [Rollover Fix](https://smwc.me/s/14053) by Noobish Noobsicle
 - [Rope Fix](https://smwc.me/s/8784) by Alcaro
-- Throw Direction Fix - PangeaPanga, AmazingChest
+- Throw Direction Fix by PangeaPanga, AmazingChest
+- Piranha Plant Stems Fix by Ice Man
 - [Time Up Fix](https://smwc.me/s/15110) by Alcaro
 - [Walljump/Note Block Glitch Fix v1.6](https://smwc.me/s/19932) by lolcats439
+- [Player X Speed Fix 3.0](https://smwc.me/s/24862) by HammerBrother, tjb0607
+- [Line-Guided Rope Length Fix](https://smwc.me/s/18948) by imamelia
 
 ## UberASM
 - [Toggle Status Bar](https://www.patreon.com/posts/40894949) by dtothefourth
