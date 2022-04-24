@@ -4,39 +4,28 @@ Version 4 of the Romhack Races baserom has made several changes to the vanilla g
 
 Yoshi's Island 1 (level 105 in Lunar Magic) has been replaced with a Demo level that shows off or explains the custom blocks and advice for constructing your level.
 
-[![demo level](https://i.imgur.com/RePyw71.png)](https://i.imgur.com/RePyw71.png)
-
 ## Graphics Changes & Additions
 
 ### Map16 Additions
 
 Page 02 of Map16 has several common tiles laid out in a readable way as well as the included custom blocks with their graphics and other global graphics. While it is still [advisable to construct levels using the Lunar Magic "Objects" menu](https://www.smwcentral.net/?p=viewthread&t=104943) these tiles are here for your convenience.
 
-![page 02 of Map16](https://i.imgur.com/AnzY3Ou.png)
-
 ### Extended Tiles for Mario
 
-[A patch has been applied](https://smwc.me/s/26002) to upload all of Mario's 8x8 tiles that were originally in `GFX00.bin` via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, the benefit has been to free up space in SP1 that allowed for some sprite remapping. This will have an effect on how Mario looks in Lunar Magic (shown below) but will not have any effect in-game.
-
-![Off Mario Tiles](https://i.imgur.com/mmSblps.png)
+[A patch has been applied](https://smwc.me/s/26002) to upload all of Mario's 8x8 tiles that were originally in `GFX00.bin` via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, the benefit has been to free up space in SP1 that allowed for some sprite remapping. This will have an effect on how Mario looks in Lunar Magic but will not have any effect in-game.
 
 ### Sprite Remaps
 
-The graphics for the note block and ON/OFF block bounce sprites have been remapped, as well as the tiles for Yoshi's tongue and throat, which means there will be no more broken graphics when using these in levels that do not have the proper header. The tiles for these sprites are now in `GFX00.bin` (see below) so if you make changes to the presents logo be sure to preserve those changes.
-
-![GFX00 Updates](https://i.imgur.com/gR4Ppho.png)
+The graphics for the note block and ON/OFF block bounce sprites have been remapped, as well as the tiles for Yoshi's tongue & throat and the tiles for the lava splashes which means there will be no more broken graphics when using these in levels that do not have the proper header. 
+The tiles for these sprites are now in `GFX00.bin` so if you make changes to the "Presents" logo or anything else in GFX00 be sure to preserve those changes.
 
 ### Global Blocks
 
 Much of the graphics for Big Bush object (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. The bush tiles are available as ExGraphics `ExGFXFE` as needed if you desire them in your levels (see the demo level for an example).
 
-![GFX17 Updates](https://i.imgur.com/DvHRJje.png)
-
 ### Font
 
-A custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics `ExGFXFF` for use as in-level text.
-
-![font](https://i.imgur.com/1hkBUFH.png)
+A custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics as `ExGFXFF` for use as in-level text.
 
 ### Minor Visual Changes & Fixes
 
@@ -56,8 +45,6 @@ Several minor visual problems and oversights in the vanilla game have been fixed
 
 ## Block Additions
 
-![block additions](https://i.imgur.com/s224of6.png)
-
 A handful of commonly used custom blocks have been included in version 4, as shown above:
 - blocks that only Mario can pass through
 - blocks that only sprites can pass through
@@ -66,14 +53,13 @@ A handful of commonly used custom blocks have been included in version 4, as sho
 - a block that breaks when a thrown sprite hits it
 - a block that silently kills any sprite, including held sprites (**Warning: this will lock the game if you're in P-balloon as the balloon is a held sprite.**)
 - an instant death block, even when Mario is on Yoshi or has a powerup.
+- a power-up filter block
 
 A demonstration of each can be found in the 105 level in the baserom itself.
 
 ## Sprite Changes
 
 The classic and upside down Piranha Plant has been restored via hex editing and can be used from the sprite menu as normal without the need for ExGraphics.
-
-![piranha plants](https://i.imgur.com/36VyOFP.png)
 
 ## Gameplay Changes
 
@@ -83,8 +69,11 @@ Some minor changes have been made to the game to optimize it for building Kaizo 
 - Mario-Sprite interaction has been patched to be every frame (colloquially known as the "Frame Rules" patch).
 - Scrolling with the L/R buttons has been disabled.
 - Midways do not give powerups.
+- the rescue message when Yoshi hatches from an egg has been removed
 - Spinning is guaranteed to flip your direction while Mario is cape-flying.
 - the bridge will no longer break in the Reznor fight
+- the framerule on yellow koopa jumping has been removed
+
 
 ## Fixed Bugs & Glitches
 
@@ -105,3 +94,5 @@ A number of bugs and glitches have been patched out of the original game so they
 - you can no longer duplicate a P-Switch with Yoshi by tonguing a pressed switch.
 - clipping into noteblocks or any block in a wall (to get a jump off of it) has been patched out
 - you can no longer go though blocks while using a P-balloon or Lakitu cloud, by holding the left and right buttons simultaneously.
+- a number of bugs when using HDMA have be fixed
+- a bug where the message box closing removes sprite tiles has been fixed
