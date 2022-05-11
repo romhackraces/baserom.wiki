@@ -16,27 +16,27 @@ The build options are pretty straightforward as they are just automated actions 
 
 #### 1. Apply Asar Patches
 
-This option will automatically read the list of patches stored in `common\asar` and denoted in `common\list_asar.txt` and apply them to the specified ROM file in the build script.
+This option will automatically read the list of patches stored in `Asar` and denoted in `list_asar.txt` and apply them to the specified ROM file in the build script.
 
 #### 2. Insert Custom Blocks
 
-Automatically will run GPS and apply the list of blocks specified in `common\list_gps.txt` to the specified ROM file in the build script.
+Automatically will run GPS and apply the list of blocks specified in `list_gps.txt` to the specified ROM file in the build script.
 
 #### 3. Insert Custom Sprites
 
-Automatically will run PIXI and apply the list of sprites specified in `common\list_pixi.txt` to the specified ROM file in the build script.
+Automatically will run PIXI and apply the list of sprites specified in `list_pixi.txt` to the specified ROM file in the build script.
 
 #### 4. Insert Custom Music
 
-The way the baserom is setup it is possible to run AddMusicK manually but this option will automatically run AddMusicK and insert all custom music that has been included.
+This option will automatically run AddMusicK and insert all custom music that has been included.
 
 #### 5. Insert Custom UberASM
 
-Automatically will run UberASMTool and apply all uberASM specified in `common\list_uberasm.txt` to the specified ROM file in the build script.
+Automatically will run UberASMTool and apply all uberASM specified in `list_uberasm.txt` to the specified ROM file in the build script.
 
 #### 6. Create BPS Patch
 
-This will create a BPS patch of your hack using FLIPS for ease of distributing your game.
+This will create a BPS patch of your hack using Flips for ease of distributing your game.
 
 ## Backing Up Your Hack
 
@@ -54,7 +54,7 @@ This will use Lunar Magic's map16 export feature to save *all* of your hack's ma
 
 #### 3. Export Shared Palettes
 
-This will use Lunar Magic's map16 export feature to save a copy of the *shared* palette (not the palettes of individual levels) in the 'Palettes` folder, this action is also time-stamped. This action is only really necessary if you modify the shared palettes of the ROM as individual level palettes will be saved when you export levels in the first option.
+This will use Lunar Magic's map16 export feature to save a copy of the *shared* palette (not the palettes of individual levels) in the `Palettes` folder, this action is also time-stamped. This action is only really necessary if you modify the shared palettes of the ROM as individual level palettes will be saved when you export levels in the first option.
 
 #### 4. Create a time-stamped backup of your ROM
 
