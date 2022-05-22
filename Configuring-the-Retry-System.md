@@ -3,7 +3,7 @@ The [retry_config](https://github.com/romhackraces/baserom/tree/main/common/retr
     settings.asm 
     tables.asm 
 
-Additional documentation for the retry system will be in [Help](https://github.com/romhackraces/baserom/tree/main/Docs/retry_docs). 
+Additional documentation for the retry system can be found in the [Docs](https://github.com/romhackraces/baserom/tree/main/Docs/retry_docs) folder. 
 
 **IMPORTANT: You must reapply UberASM every time you make configuration changes to the retry system.**
 
