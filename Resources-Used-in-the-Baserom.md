@@ -1,34 +1,44 @@
 ## Asar Patches
 - [$13FB Game Crash Fix (Fireberry)](https://smwc.me/s/18319) by p4plus2
+- [Ball n' Chain and Yoshi Interaction Fix](https://smwc.me/s/22761) by Kevin
 - [Block Duplication Fix v1.5](https://smwc.me/s/18413) by Tattletale, lolcats439
 - [Capespin During Flight Fix](https://smwc.me/s/17463) by betalogic
+- [Cluster Boo Ducking Fix](https://smwc.me/s/11618) by Alcaro
 - [Double Spinjump Antifail](https://smwc.me/s/13400) by Alcaro
 - [Feather Autoscroll Freeze Fix](https://smwc.me/s/19333) by Romi
+- [Free up Tiles 69 and 83](https://smwc.me/s/14538) by Alcaro
 - [Layer 2 Buoyancy Optimization](https://smwc.me/s/16366) by worldpeace
+- [Layer 2+3 Wallrun Triangle Fix](https://smwc.me/s/21413) by dtothefourth
 - [Line Guide Acts-Like Fix](https://smwc.me/s/23847) by imamelia, worldpeace
-- [Mario's 8x8 Tiles DMA-er](https://smwc.me/s/26002) by Ladida, lx5
+- [Line-Guided Rope Length Fix](https://smwc.me/s/18948) by imamelia
+- [Mario's 8x8 Tiles DMA-er](https://smwc.me/s/30045) by Ladida, lx5
+- [Moving Castle Block Offscreen Handling Fix v1.1](https://smwc.me/s/18721) by Blind Devil
 - [No More Sprite Tile Limits v1.2.1](https://smwc.me/s/24816) by Arujus, MathOnNapkins, Tattletale, NoelYoshi, Vitor Vilela, edit1754
 - [P-Balloon and Cloud Clipping Fix](https://smwc.me/s/8771) by lolcats439
-- [P-Switch Duplication with Yoshi Fix](https://smwc.me/s/22611) by KevinM
+- [P-Switch Duplication with Yoshi Fix](https://smwc.me/s/22611) by Kevin
+- Piranha Plant Stems Fix by Ice Man
+- [Placeable (Kicked) Throw Block](https://smwc.me/s/22809) by Kevin
+- [Placeable Disco Shell](https://smwc.me/s/21597) by Alcaro
+- [Placeable Kicked Shell v1.1](https://smwc.me/s/28994) by Kevin
+- [Player X Speed Fix 3.0](https://smwc.me/s/24862) by HammerBrother, tjb0607
+- [Poison Mushroom v1.0](https://smwc.me/s/20440) by JackTheSpades, mikeyk
+- [RAM Specific L/R Scroll Disable](https://smwc.me/s/20355) by Chdata
+- [RAM Toggled Status Bar (& IRQ)](https://smwc.me/s/28449) by Kevin
 - [Rollover Fix](https://smwc.me/s/14053) by Noobish Noobsicle
 - [Rope Fix](https://smwc.me/s/8784) by Alcaro
-- Throw Direction Fix by PangeaPanga, AmazingChest
-- Piranha Plant Stems Fix by Ice Man
+- [Spike Swim Fix v1.1](https://smwc.me/s/17740) by Alcaro, yoshifanatic
+- [Spin Throw Direction and Offset](https://smwc.me/s/30045) by AmazingChest
 - [Time Up Fix](https://smwc.me/s/15110) by Alcaro
+- [Torpedo Ted Offscreen Smoke Fix](https://smwc.me/s/26503) by Kevin
+- [Triple Ball 'n' Chain](https://smwc.me/s/19256) by imamelia
 - [Walljump/Note Block Glitch Fix v1.6](https://smwc.me/s/19932) by lolcats439
-- [Player X Speed Fix 3.0](https://smwc.me/s/24862) by HammerBrother, tjb0607
-- [Line-Guided Rope Length Fix](https://smwc.me/s/18948) by imamelia
 
 ## UberASM
-- [Toggle Status Bar](https://www.patreon.com/posts/40894949) by dtothefourth
-- [ON/OFF Double Hit fix](https://smwc.me/s/21081) by KevinM
-- [Retry System](https://github.com/kkevinm/retry-system/releases/tag/v0.2.6) by KevinM
+- [ON/OFF Double Hit fix](https://smwc.me/s/21081) by Kevin
+- [Retry System v0.3.3](https://github.com/kkevinm/retry-system/releases/tag/v0.3.3) by Kevin
 
 ## Custom Blocks
-- Basic Mario/Sprite Solid Blocks by AmperSam
-- Basic ON/OFF Blocks by AmperSam
-- Basic Power Up Filter Block by AmperSam
-- Block Breakable by Item by JUMP Team
+- Thrown Item Breakable Block from JUMP baserom
 - [Hurt / Death Block for Kaizo / Pit Hacks](https://smwc.me/s/27268) by dacin
 - [One-way blocks 1.2](https://smwc.me/s/18158) by HammerBrother
 
