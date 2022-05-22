@@ -9,11 +9,7 @@ Additional documentation for the retry system will be in [Help](https://github.c
 
 ## Changing the Prompt Visuals
 
-By default, the RHR baserom uses the minimal style retry.
-
-![Retry System Without Box](https://i.imgur.com/qtGU3bA.png)
-
-If you would like to change the Retry System's prompt visuals, in `settings.asm`, you can change `!no_prompt_box` to re-enable the black box and `!no_exit_option` to show the exit option.
+By default, the RHR baserom uses the minimal style retry. If you would like to change the Retry System's prompt visuals, in `settings.asm`, you can change `!no_prompt_box` to re-enable the black box and `!no_exit_option` to show the exit option.
 
 ## Changing to Fast (Instant) Retry or No Retry
 
