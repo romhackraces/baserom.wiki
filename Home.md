@@ -1,19 +1,10 @@
 # Making a Level for Romhack Races
 
-If you are creating a level for us, or are interested in doing so in the future, please read the following information about our standards, playtesting process and collaboration efforts. Additionally, please refrain from using your level to explicitly promote upcoming or other creative works outside of the weekly race level.
+If you are creating a level for us, or are interested in doing so in the future, please read the following information about our standards, playtesting process and collaboration efforts. Additionally, please refrain from using your level to explicitly promote upcoming hacking or other creative works outside of the weekly race level.
 
 ## Disclaimer
 
-By submitting your level to Romhack Races, you are giving us permission to feature your level in any potential collaboration hack, best-of video, or other creative work that would be made by the Romhack Races team. In all instances, you would be credited as the creator of your level.
-
-### Collaboration Requirements
-
-Romhack Races may choose to assemble standalone hacks comprised of multiple race levels for submission to SMW Central.  In order for your level to be included in the hack within such a collaboration, the following guidelines must be followed:
-* Global patches (anything that requires Asar) are strictly disallowed. If this is an issue, please contact the playtesting team.
-* No more than six (6) Map16 pages per level. If you use multiple Map16 pages, please fill one page fully before creating a new one.
-* If you rebuild the base ROM from scratch not remove any of the applied patches or resources.
-
-While we understand that you may not wish to abide by these guidelines or may not wish to create a level for consideration in potential future collaboration releases, we ask that you create a level that you would be comfortable sharing and strongly consider adhering to these guidelines. 
+By submitting your level to Romhack Races, you are giving us permission to feature your level in any potential compilation hack, best-of video, or other creative work that would be made by the Romhack Races team. In all instances, you would be credited as the creator of your level.
 
 ## Playtesting
 
