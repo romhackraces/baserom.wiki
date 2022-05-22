@@ -21,7 +21,7 @@ The tiles for these sprites are now in `GFX00.bin` so if you make changes to the
 
 ### Global Blocks
 
-Much of the graphics for Big Bush object (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. The bush tiles are available as ExGraphics `ExGFXFE` as needed if you desire them in your levels (see the demo level for an example).
+Much of the graphics for Big Bush object and Large Slanted Pipe (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. The bush and pipe tiles are available as ExGraphics `ExGFXB80` which if loaded into `BG2` will correct their graphics in your levels (see the demo level for an example).
 
 ### Font
 
@@ -54,12 +54,27 @@ A handful of commonly used custom blocks have been included in version 4, as sho
 - a block that silently kills any sprite, including held sprites (**Warning: this will lock the game if you're in P-balloon as the balloon is a held sprite.**)
 - an instant death block, even when Mario is on Yoshi or has a powerup.
 - a power-up filter block
+- a custom question mark block with a poison mushroom in it.
 
 A demonstration of each can be found in the 105 level in the baserom itself.
 
 ## Sprite Changes
 
 The classic and upside down Piranha Plant has been restored via hex editing and can be used from the sprite menu as normal without the need for ExGraphics.
+
+Through a variety of patches some vanilla sprites now have new features that can be enabled by setting the extra bit of each:
+
+1. You can place a disco shell if you insert of of the shell sprites (number DA, DB, DC, DD or DF) with extra bit set to 1.
+
+2. You can spawn a variety of kicked shell by:
+	
+   * placing one of the 4 Koopa sprites (sprite number 4 through 7) with extra bit set to 1 to get a kicked shell of the same color. 
+   * placing a Green Parakoopa (sprite 8 or 9) with extra bit set to 1 will spawn a kicked "special green shell" (sprite DF). 
+   * placing a Buzzy Beetle (sprite 11) with extra bit set to 1 will spawn a kicked Buzzy.
+
+3. You can now place a Throw Block (sprite 53) with the extra bit set to 0, the block will spawn in the stationary state, if set to 1 it will spawn kicked towards Mario. 
+
+4. You can place a triple rotating Ball 'n' Chain by inserting the three rotating gray platforms (sprite E0) with extra bit set to 1.
 
 ## Gameplay Changes
 
