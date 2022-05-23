@@ -1,33 +1,48 @@
 Version 4 of the Romhack Races baserom has made several changes to the vanilla game via patches and hex edits that are either to provide quality of life changes, bug fixes or accommodate ease of level-building.
 
-## Demo Level
+# Demo Level
 
 The baserom has a Demo level inserted into level 105 (which is normally "Yoshi's Island 1" but that has been moved to the unused level 112) that shows off or explains the custom blocks and advice for constructing your level right when you open Lunar Magic.
 
-## Graphics Changes & Additions
+# Graphics Changes & Additions
 
-### Map16 Additions
+A significant number of graphical changes have been made to the base game, this is mostly to accommodate the addition of custom assets while avoiding the use of ExGraphics.
 
-Page 02 of Map16 has several common tiles laid out in a readable way as well as the included custom blocks with their graphics and other global graphics. While it is still [advisable to construct levels using the Lunar Magic "Objects" menu](https://www.smwcentral.net/?p=viewthread&t=104943) these tiles are here for your convenience.
-
-### Extended Tiles for Mario
+## Extended Tiles for Mario
 
 [A patch has been applied](https://smwc.me/s/26002) to upload all of Mario's 8x8 tiles that were originally in `GFX00.bin` via DMA. This means that several tiles are now dynamically loaded instead of being stored in the main graphics, the benefit has been to free up space in SP1 that allowed for some sprite remapping. This will have an effect on how Mario looks in Lunar Magic but will not have any effect in-game.
 
-### Sprite Remaps
+## Remapping
 
-The graphics for the note block and ON/OFF block bounce sprites have been remapped, as well as the tiles for Yoshi's tongue & throat and the tiles for the lava splashes which means there will be no more broken graphics when using these in levels that do not have the proper header. 
-The tiles for these sprites are now in `GFX00.bin` so if you make changes to the "Presents" logo or anything else in GFX00 be sure to preserve those changes.
+### Global Sprites
 
-### Global Blocks
+In the newly available space in SP1, the graphics for the note block, glass block and ON/OFF block bounce sprites have been remapped to open tiles, as well as the sprite tiles for Yoshi's tongue & throat and the lava splashes which means there will be no more broken graphics when using these in levels that do not have the proper header.  An additional tile for a Poison Mushroom is also included as that was added to the baserom.
 
-Much of the graphics for Big Bush object and Large Slanted Pipe (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks and extra animations. The bush and pipe tiles are available as ExGraphics `ExGFXB80` which if loaded into `BG2` will correct their graphics in your levels (see the demo level for an example).
+**NOTE: as the tiles for these sprites are now in `GFX00.bin` if you make changes to the "Presents" logo be sure to preserve those changes**
 
-### Font
+### Rearranged Sprite Tiles
 
-A custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics as `ExGFXFF` for use as in-level text.
+The tiles for the flopping cheep-cheep have been remapped to SP3 (using space freed up by SP1 remaps) so all graphics for the fish are in the same slot, but some minor rearranging has been done to `GFX13` to accommodate their graphics, this affects one of the Hammer Brother's Hammer frames and the egg shell tile.
 
-### Minor Visual Changes & Fixes
+In the space freed up in SP2 by the flopping fish, the stem tile for the Piranha plant and the other sliding koopa frame has been remapped to those locations.
+
+## Global Blocks
+
+Much of the graphics for Big Bush object and Large Slanted Pipe (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks, the tiles for Screen Scrolling Pipes and global block animations. 
+
+The bush and large pipe tiles will appear broken in all levels that use the Vanilla object but they are available as ExGraphics `ExGFXB80` which if loaded into `BG2` will correct their graphics (see the demo level for an example).
+
+## Font
+
+An entirely optional custom 8x8 font and symbol pack (as seen in the demo level) has been included in ExGraphics as `ExGFXFF` for use as in-level text.
+
+## Changed Vanilla Graphics
+
+### Rope (GFX16)
+
+Since the line guides are now a global graphic, the rope tile set has been adjusted to give the ropes a proper corner tile for use with ground objects. Additionally the log bridge object has been remapped to this tileset, with its tiles no longer being in `GFX19`.
+
+## Minor Visual Changes & Fixes
 
 Several minor visual problems and oversights in the vanilla game have been fixed or corrected:
 - the bottom tiles of the Goal point poles have been re-tiled in map16 to appear normal
@@ -41,9 +56,14 @@ Several minor visual problems and oversights in the vanilla game have been fixed
 - the Swooper ceiling and dead Swooper graphics have been fixed
 - an incorrect tile in the keyhole iris effect has been fixed
 - the Erase Game darkening has been removed
-- palette of the double hit shell [has been changed](https://github.com/romhackraces/baserom/blob/main/common/asar/HexEdits.asm#L90) to appears grey in game (this will also affect the green parakoopa). To undo this, change the value in HexEdits.asm and reapply them.
+- the incorrect tile color in the layer 3 cave background has been fixed
 
-## Block Additions
+## Map16 Additions
+
+Page 02 of Map16 has several common tiles laid out in a readable way as well as the included custom blocks with their graphics and other global graphics. While it is still [advisable to construct levels using the Lunar Magic "Objects" menu](https://www.smwcentral.net/?p=viewthread&t=104943) these tiles are here for your convenience.
+
+
+# Block Additions
 
 A handful of commonly used custom blocks have been included in version 4, as shown above:
 - blocks that only Mario can pass through
@@ -51,14 +71,12 @@ A handful of commonly used custom blocks have been included in version 4, as sho
 - directional one-way blocks
 - ON/OFF blocks, a block that is solid when a switch is ON and not when switch OFF and vice versa
 - a block that breaks when a thrown sprite hits it
-- a block that silently kills any sprite, including held sprites (**Warning: this will lock the game if you're in P-balloon as the balloon is a held sprite.**)
+- a block that silently kills any sprite, including any held sprites.
 - an instant death block, even when Mario is on Yoshi or has a powerup.
 - a power-up filter block
 - a custom question mark block with a poison mushroom in it.
 
-A demonstration of each can be found in the 105 level in the baserom itself.
-
-## Sprite Changes
+# Sprite Changes
 
 The classic and upside down Piranha Plant has been restored via hex editing and can be used from the sprite menu as normal without the need for ExGraphics.
 
@@ -76,7 +94,7 @@ Through a variety of patches some vanilla sprites now have new features that can
 
 4. You can place a triple rotating Ball 'n' Chain by inserting the three rotating gray platforms (sprite E0) with extra bit set to 1.
 
-## Gameplay Changes
+# Gameplay Changes
 
 Some minor changes have been made to the game to optimize it for building Kaizo levels:
 
@@ -90,7 +108,7 @@ Some minor changes have been made to the game to optimize it for building Kaizo 
 - the framerule on yellow koopa jumping has been removed
 
 
-## Fixed Bugs & Glitches
+# Fixed Bugs & Glitches
 
 A number of bugs and glitches have been patched out of the original game so they will not impact your levels:
 
