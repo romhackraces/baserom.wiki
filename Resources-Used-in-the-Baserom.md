@@ -1,4 +1,6 @@
-## Asar Patches- [$13FB Game Crash Fix (Fireberry)](https://smwc.me/s/18319) by p4plus2
+## Asar Patches
+
+- [$13FB Game Crash Fix (Fireberry)](https://smwc.me/s/18319) by p4plus2
 - [Ball n' Chain and Yoshi Interaction Fix](https://smwc.me/s/22761) by Kevin
 - [Block Duplication Fix v1.5](https://smwc.me/s/18413) by Tattletale, lolcats439
 - [Capespin During Flight Fix](https://smwc.me/s/17463) by betalogic
@@ -13,7 +15,7 @@
 - [Line Guide Acts-Like Fix](https://smwc.me/s/23847) by imamelia, worldpeace
 - [Line-Guided Rope Length Fix](https://smwc.me/s/18948) by imamelia
 - [Lunar Magic's "VRAM Patch" Optimization](https://smwc.me/s/28028) by Kevin
-- [Mario's 8x8 Tiles DMA-er](https://smwc.me/s/30045) by Ladida, lx5
+- [Mario's 8x8 Tiles DMA-er](https://smwc.me/s/26002) by Ladida, lx5
 - [Moving Castle Block Offscreen Handling Fix v1.1](https://smwc.me/s/18721) by Blind Devil
 - [No More Sprite Tile Limits v1.2.1](https://smwc.me/s/24816) by Arujus, MathOnNapkins, Tattletale, NoelYoshi, Vitor Vilela, edit1754
 - [P-Balloon and Cloud Clipping Fix](https://smwc.me/s/8771) by lolcats439
