@@ -2,7 +2,7 @@ Version 4 of the Romhack Races baserom has made several changes to the vanilla g
 
 ## Demo Level
 
-Yoshi's Island 1 (level 105 in Lunar Magic) has been replaced with a Demo level that shows off or explains the custom blocks and advice for constructing your level.
+The baserom has a Demo level inserted into level 105 (which is normally "Yoshi's Island 1" but that has been moved to the unused level 112) that shows off or explains the custom blocks and advice for constructing your level right when you open Lunar Magic.
 
 ## Graphics Changes & Additions
 
