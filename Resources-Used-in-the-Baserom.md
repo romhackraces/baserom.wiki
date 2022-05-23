@@ -1,5 +1,7 @@
 ## Asar Patches
 
+There's a wealth of fixes, enhancements and features added to this baserom via Asar.
+
 - [$13FB Game Crash Fix (Fireberry)](https://smwc.me/s/18319) by p4plus2
 - [Ball n' Chain and Yoshi Interaction Fix](https://smwc.me/s/22761) by Kevin
 - [Block Duplication Fix v1.5](https://smwc.me/s/18413) by Tattletale, lolcats439
@@ -37,6 +39,10 @@
 - [Torpedo Ted Offscreen Smoke Fix](https://smwc.me/s/26503) by Kevin
 - [Triple Ball 'n' Chain](https://smwc.me/s/19256) by imamelia
 - [Walljump/Note Block Glitch Fix v1.6](https://smwc.me/s/19932) by lolcats43
+- [Horizontal Scroll Snap Fix](https://smwc.me/s/29085) by Kevin
+- [Monty Mole, Hammer Bro and Dry Bone Behavior on Extra Bit](https://smwc.me/s/30450) by Kevin
+- [Star/Slide Kill GFX Fix](https://smwc.me/s/30709) by Kevin
+- [RAM Controlled Mario's Fireballs Limit](https://smwc.me/s/29898) by Kevin
 
 ## UberASM
 - [ON/OFF Double Hit fix](https://smwc.me/s/21081) by Kevin
