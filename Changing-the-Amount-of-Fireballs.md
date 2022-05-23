@@ -1,0 +1,22 @@
+This baserom features the ability to set the amount of fireballs in a level via a RAM flag. What this means for your levels is that you can change the number of fireballs Mario can shoot by applying `MoreFireballs.asm` to your level with UberASM (this is enabled on the Demo level).
+
+If you already have an ASM applied to your level you can insert this into that ASM file's `init:` section.
+
+```
+; Make sure this is the same as the patch
+!fireballs_freeram = $60
+
+; How many fireballs to have in this level
+!fireballs_level_amount = $05
+
+init:
+    lda.b #!fireballs_level_amount : sta !fireballs_freeram
+    rtl
+```
+
+You can also in both methods set the `!fireballs_level_amount` to whatever you want by editing the file.
+
+**Notes from the Author:**
+
+* fireball amounts higher than 2 won't work correctly in vanilla mode 7 bosses (likely to cause graphical glitches).
+* after the first 2 fireballs, the others won't be reserved like the normal ones. All this means is that Mario won't be able to shoot up to the amount you set if the extended sprite slots are full (i.e. there's a lot of extended sprites on screen), so keep that in mind for your level design. In any case, 2 fireballs are always guaranteed to spawn.
