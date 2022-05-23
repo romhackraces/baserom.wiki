@@ -1,4 +1,4 @@
-This baserom features the ability to set the amount of fireballs in a level via a RAM flag. What this means for your levels is that you can change the number of fireballs Mario can shoot by applying `MoreFireballs.asm` to your level with UberASM (this is enabled on the Demo level).
+This baserom features the ability to set the amount of fireballs Mario can shoot in a level via a RAM flag. What this means for your levels is that by applying `MoreFireballs.asm` to your level with UberASM (this is enabled on the Demo level) you can change the number of fireballs Fire Mario can shoot to whatever you want (within technical limits).
 
 If you already have an ASM applied to your level you can insert this into that ASM file's `init:` section.
 
