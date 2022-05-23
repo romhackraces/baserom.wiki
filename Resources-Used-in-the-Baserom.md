@@ -10,6 +10,7 @@
 - [Feather Autoscroll Freeze Fix](https://smwc.me/s/19333) by Romi
 - [Fixed Color Data NMI Optimizer](https://smwc.me/s/18596) by Ladida
 - [Free up Tiles 69 and 83](https://smwc.me/s/14538) by Alcaro
+- [Horizontal Scroll Snap Fix](https://smwc.me/s/29085) by Kevin
 - [Layer 2 Buoyancy Optimization](https://smwc.me/s/16366) by worldpeace
 - [Layer 2+3 Wallrun Triangle Fix](https://smwc.me/s/21413) by dtothefourth
 - [Line Guide Acts-Like Fix](https://smwc.me/s/23847) by imamelia, worldpeace
