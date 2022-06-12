@@ -6,6 +6,8 @@ As said in the README, the RomHack Races baserom has 3 main build script sets to
 
 This page will go into detail about how to use each of those.
 
+Unlike the typical use case, the build scripts specify a particular list file for each tool as to make them somewhat easier to manage. You can add or remove resources as you would under normal circumstances but you will have to run the build script to apply any changes.
+
 ## Building Your Hack
 
 When you run the `@build_baserom.bat` script (by double-clicking it in File Explorer) you will be given a menu in the Command Prompt with a list of build options for your hack:
