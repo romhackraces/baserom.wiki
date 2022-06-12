@@ -1,8 +1,8 @@
-### ExGFX60
-Global ExAnimation resource, contains optional frames for One-Ways (overrides the cloud graphics), see the Demo level ExAnimation settings.
+### ExGFX61: Global ExAnimation
+Contains optional frames for One-Ways (overrides the cloud graphics) and for the Infinite throw block. See the Demo level ExAnimation settings for more details
 
-### ExGFXB80
-The 8x8 bush and large pipe tiles from GFX17 that were sacrificed for global block graphics, load this in your levels in slot BG2 to restore their graphics.
+### ExGFXE17: Custom Global Block Tiles
+All the tiles for the custom global blocks found in the Demo Level. This ExGFX resource is a drop in replacement for GFX17 that overrides the Big Bush and Large Slanted Pipe tiles.
 
-### ExGFXFF
-This is the basic 8x8 font used in the Demo level.
+### ExGFXFF: Font
+This is a basic 8x8 font and symbol set, used in the Demo levels for in-game text.
