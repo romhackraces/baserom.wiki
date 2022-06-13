@@ -42,22 +42,6 @@ An entirely optional custom 8x8 font and symbol pack (as seen in the demo level)
 
 Since the line guides are now a global graphic, the rope tile set has been adjusted to give the ropes a proper corner tile for use with ground objects. Additionally the log bridge object has been remapped to this tileset, with its tiles no longer being in `GFX19`.
 
-## Minor Visual Changes & Fixes
-
-Several minor visual problems and oversights in the vanilla game have been fixed or corrected:
-- the bottom tiles of the Goal point poles have been re-tiled in map16 to appear normal
-- the animation frames of the midway have been fixed
-- animated castle stairs/conveyors have been fixed to have bricks
-- the chuck arm's palette has been fixed
-- dolphin tails will no longer appear when they are vertically off screen
-- the backwards end tile on the turn block bridge sprites have been corrected
-- the palette error on the "S" of MARIO START has been corrected
-- Wendy's bow animation has been fixed
-- the Swooper ceiling and dead Swooper graphics have been fixed
-- an incorrect tile in the keyhole iris effect has been fixed
-- the Erase Game darkening has been removed
-- the incorrect tile color in the layer 3 cave background has been fixed
-- the unused Yoshi dust has been restored
 
 ## Map16 Additions
 
@@ -98,7 +82,11 @@ Through a variety of patches some vanilla sprites now have new features that can
 
 4. You can place a triple rotating Ball 'n' Chain by inserting the three rotating gray platforms (sprite E0) with extra bit set to 1.
 
-# Gameplay Changes
+# Tweaks
+
+Many minor fixes or edits have been made to the base game via hex edits.
+
+## Gameplay Changes
 
 Some minor changes have been made to the game to optimize it for building Kaizo levels:
 
@@ -119,7 +107,7 @@ Some minor changes have been made to the game to optimize it for building Kaizo 
 - Mario won't clip through a Mega Mole when it gets upwards speed while standing on it
 
 
-# Fixed Bugs & Glitches
+## Fixed Bugs & Glitches
 
 A number of bugs and glitches have been patched out of the original game so they will not impact your levels:
 
@@ -141,3 +129,20 @@ A number of bugs and glitches have been patched out of the original game so they
 - a number of bugs when using HDMA have be fixed
 - a bug where the message box closing removes sprite tiles has been fixed
 - a glitch with blocks not activating when hit with thrown sprites has been fixed
+
+## Visual Changes & Fixes
+
+Several minor visual problems and oversights in the vanilla game have been fixed or corrected:
+- the bottom tiles of the Goal point poles have been re-tiled in map16 to appear normal
+- the animation frames of the midway have been fixed
+- animated castle stairs/conveyors have been fixed to have bricks
+- the chuck arm's palette has been fixed
+- dolphin tails will no longer appear when they are vertically off screen
+- the backwards end tile on the turn block bridge sprites have been corrected
+- the palette error on the "S" of MARIO START has been corrected
+- Wendy's bow animation has been fixed
+- the Swooper ceiling and dead Swooper graphics have been fixed
+- an incorrect tile in the keyhole iris effect has been fixed
+- the Erase Game darkening has been removed
+- the incorrect tile color in the layer 3 cave background has been fixed
+- the unused Yoshi dust has been restored
