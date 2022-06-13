@@ -84,7 +84,7 @@ Through a variety of patches some vanilla sprites now have new features that can
 
 # Tweaks
 
-Many minor fixes or edits have been made to the base game via hex edits.
+Many minor fixes or edits have been made to the base game via [hex edits](https://github.com/romhackraces/baserom/blob/main/Asar/Tweaks.asm).
 
 ## Gameplay Changes
 
