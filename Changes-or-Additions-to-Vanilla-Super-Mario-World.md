@@ -66,7 +66,7 @@ A handful of commonly used custom blocks have been included in version 4, as sho
 
 # Sprite Changes
 
-The classic and upside down Piranha Plant has been restored via hex editing and can be used from the sprite menu as normal without the need for ExGraphics.
+The classic and upside down Piranha Plant has been restored via a patch and can be used from the sprite menu as normal without the need for ExGraphics.
 
 Through a variety of patches some vanilla sprites now have new features that can be enabled by setting the extra bit of each:
 
