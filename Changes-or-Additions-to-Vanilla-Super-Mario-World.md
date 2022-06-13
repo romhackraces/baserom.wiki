@@ -26,11 +26,11 @@ The tiles for the flopping cheep-cheep have been remapped to SP3 (using space fr
 
 In the space freed up in SP2 by the flopping fish, the stem tile for the Piranha plant and the other sliding koopa frame has been remapped to those locations.
 
+Also in SP2, the coin game coin was remapped to use the regular sprite coin so the Donut Lift sprite could be inserted.
+
 ## Global Blocks
 
-Much of the graphics for Big Bush object and Large Slanted Pipe (in GFX17) have been removed as well as some additional remapping on various vanilla objects to accommodate graphics for global line guides, custom blocks, the tiles for Screen Scrolling Pipes and global block animations. 
-
-The bush and large pipe tiles will appear broken in all levels that use the Vanilla object but they are available as ExGraphics `ExGFXB80` which if loaded into `BG2` will correct their graphics (see the demo level for an example).
+The global line guides, custom blocks, tiles for Screen Scrolling Pipes and global block animations use tile locations that are the graphics for the Big Bush object and Large Slanted Pipe, but have to be loaded in via ExGraphics as `ExGFXE17` and they will overwrite those objects' tiles in-game.
 
 ## Font
 
@@ -57,11 +57,13 @@ Several minor visual problems and oversights in the vanilla game have been fixed
 - an incorrect tile in the keyhole iris effect has been fixed
 - the Erase Game darkening has been removed
 - the incorrect tile color in the layer 3 cave background has been fixed
+- the unused Yoshi dust has been restored
 
 ## Map16 Additions
 
 Page 02 of Map16 has several common tiles laid out in a readable way as well as the included custom blocks with their graphics and other global graphics. While it is still [advisable to construct levels using the Lunar Magic "Objects" menu](https://www.smwcentral.net/?p=viewthread&t=104943) these tiles are here for your convenience.
 
+Page 03 of Map16 has the tiles for the Screen Scrolling Pipes.
 
 # Block Additions
 
@@ -73,8 +75,10 @@ A handful of commonly used custom blocks have been included in version 4, as sho
 - a block that breaks when a thrown sprite hits it
 - a block that silently kills any sprite, including any held sprites.
 - an instant death block, even when Mario is on Yoshi or has a powerup.
-- a power-up filter block
-- a custom question mark block with a poison mushroom in it.
+- a power-up and flight filter block
+- an abridged version of screen scrolling pipes
+- a custom question mark blocks with a variety of sprites in them to override positional block limitations.
+- a throw block that is an infinite source of blocks.
 
 # Sprite Changes
 
@@ -106,6 +110,13 @@ Some minor changes have been made to the game to optimize it for building Kaizo 
 - Spinning is guaranteed to flip your direction while Mario is cape-flying.
 - the bridge will no longer break in the Reznor fight
 - the framerule on yellow koopa jumping has been removed
+- the float framerule has been removed from Cape
+- Horizontal pipes now have an exit sound.
+- Bob-Omb explosions now interact with Mario and other sprites every frame
+- RNG has been removed from jumping fireballs/podobos
+- the timeout on the intro message has been shortened
+- Mario won't shoot fireballs while spin jumping
+- Mario won't clip through a Mega Mole when it gets upwards speed while standing on it
 
 
 # Fixed Bugs & Glitches
@@ -129,3 +140,4 @@ A number of bugs and glitches have been patched out of the original game so they
 - you can no longer go though blocks while using a P-balloon or Lakitu cloud, by holding the left and right buttons simultaneously.
 - a number of bugs when using HDMA have be fixed
 - a bug where the message box closing removes sprite tiles has been fixed
+- a glitch with blocks not activating when hit with thrown sprites has been fixed
