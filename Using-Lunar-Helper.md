@@ -25,7 +25,7 @@ Loads the previously-built ROM into the configured emulator for testing. The ROM
 Executes the above two commands in sequence.
 
 ### E - Edit (in Lunar Magic)
-Opens the previously-built ROM in Lunar Magic. The ROM must already be built first.
+Opens the previously-built ROM in Lunar Magic. The ROM must already be built first. **Note: It is important to open Lunar Magic through Lunar Helper or otherwise run Lunar Magic from your project's `Tools\LunarMagic` directory in order for Lunar Monitor to run. If you do not, your level edits will not be saved in a way Lunar Helper can track and build, and Lunar Helper will overwrite those changes on Build or Quick Build!** See below for more information on Lunar Monitor.
 
 ### P - Package
 Creates a BPS patch for your ROM against the configured clean SMW ROM, so that you can share it!
