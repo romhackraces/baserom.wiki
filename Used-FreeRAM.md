@@ -1,18 +1,21 @@
 Several resources in the baserom use FreeRAM, this may conflict with additional resources you may choose to use.
 
 ```
-$0F3A - Screen Scrolling Pipes - 2 bytes
-$0F3C - Screen Scrolling Pipes - 2 bytes
-$0F42 - Screen Scrolling Pipes - 5 bytes
-$140B - CapeSpinDirectionConsistency.asm - 1 byte
-$0DC3 - SpriteScrollFix.asm - 1 byte
-$1929 - BlockDuplicationFix.asm - 1 byte
-$1DFD - library/double_hit_fix.asm - 2 bytes
-$60 - RAMControlledFireballAmount.asm - 1 byte
-$79 - RAMToggledStatusbar.asm - 1 byte
-$7C - RAMToggledLR.asm - 1 byte
 $57 - SkullRaftFix.asm - 1 byte
+$79 - RAMToggledStatusbar.asm AND SpriteItemBox.asm - 1 byte
+$7C - RAMToggledLR.asm - 1 byte
+$87 - Used by SA-1 - 1 byte
+$0DC3 - SpriteScrollFix.asm - 4 bytes
+$0F3A - Screen Scrolling Pipes - 4 bytes
+$0F42 - Screen Scrolling Pipes - 5 bytes
+$140B - FreeRAM to activate certain UberASM code (cleared at level load) - 2 bytes
+$146C - Used by Lunar Magic - 1 byte
+$1487 - SpriteScrollFix.asm - 4 bytes (if an option is set)
+$14BE - Layer2+3Triangles.asm - 1 byte
+$1696 - CapeSpinDirectionConsistency.asm - 1 byte
+$1869 - ExtendedNSTL.asm - 1 byte
+$1929 - BlockDuplicationFix.asm - 1 byte
+$1DFD - library/double_hit_fix.asm - 1 byte
 $7FB000 - AddMusicK - 2 to potentially 1032 bytes
 $7FB400 - retry_config/ram.asm - at minimum 230 bytes + 1 byte for every custom midway
-$7FB540 - Layer2+3Triangles.asm - 1 byte
 ```
