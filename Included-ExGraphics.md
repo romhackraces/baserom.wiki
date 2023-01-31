@@ -1,3 +1,6 @@
+### ExGFX101: SP2
+An alternative to GFX01 with the poison mushroom (version 4.11 and later)
+
 ### ExGFX61: Global ExAnimation
 Contains optional frames for One-Ways (overrides the cloud graphics) and for the Infinite throw block. See the Demo level ExAnimation settings for more details
 
