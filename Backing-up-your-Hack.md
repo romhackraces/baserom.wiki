@@ -1,4 +1,4 @@
-The RHR baserom comes with a `@backup_hack.bat` batch script for making timestamped backups of things in your hack. When you run the script you will be given the following option menu in the Command Prompt with a list of backup options for your hack:
+The RHR baserom comes with a `!backup_hack.bat` batch script for making timestamped backups of things in your hack. When you run the script you will be given the following option menu in the Command Prompt with a list of backup options for your hack:
 
 ![Baserom Backup Scripts](https://i.imgur.com/N9Bse5X.png)
 
