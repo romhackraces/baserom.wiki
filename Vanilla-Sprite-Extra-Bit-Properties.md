@@ -1,58 +1,49 @@
 Through a variety of patches some vanilla sprites now have new features that can be enabled by setting the extra bit of each:
 
-### Disco Shell
+All Chucks
+- extra bit = 0: normal
+- extra bit = 1: keeps their behaviour, doesn't chase Mario
 
-You can place a disco shell if you set the extra bit on any of the shell sprites.
+Shells
+- extra bit = 0: normal
+- extra bit = 1: disco shell
 
-**Shells (Sprites DA,DB,DC, DD, DF)**
-- Extra bit = 0: normal
-- Extra bit = 1: disco shell
+Big Koopas
+- extra bit = 0: normal
+- extra bit = 1: kicked shell of same color
 
-### Kicked Shell
+Green Parakoopa
+- extra bit = 0: normal
+- extra bit = 1: kicked double bounce shell
 
-You can spawn a kicked shell of a corresponding variety by setting the extra bit on the Koopa, Parakoopa or Buzzy Beetle sprites.
+Buzzy Beetle
+- extra bit = 0: normal
+- extra bit = 1: kicked buzzy shell
 
-**Koopas (Sprites 04-07)**
-- Extra bit = 0: normal
-- Extra bit = 1: kicked shell of same color
+Throw Block
+- extra bit = 0: normal, stationary
+- extra bit = 1: kicked
 
-**Green Parakoopa (sprites 08, 09)**
-- Extra bit = 0: normal
-- Extra bit = 1: kicked double bounce shell
+3 Platforms on Chains
+- extra bit = 0: normal, grey platforms
+- extra bit = 1: triple spike ball
 
-**Buzzy Beetle (sprite 11)**
-- Extra bit = 0: normal
-- Extra bit = 1: kicked buzzy shell
+Monty Moles
+- extra bit = 0: fast digging
+- extra bit = 1: slow digging
 
-### Throw Block
+Amazing Flying Hammer Bro
+- extra bit = 0: unfrequent throwing
+- extra bit = 1: frequent throwing
 
-You can now place a throw block in levels without picking one up, with the extra bit clear it will spawn in the stationary state, if set it will spawn kicked towards Mario.
+Dry Bones, stay on ledge
+- extra bit = 0: throws bones
+- extra bit = 1: doesn't throw bones
 
-**Throw Block (sprite 53)**
-- Extra bit = 0: normal, stationary
-- Extra bit = 1: kicked
+Rex
+- extra bit = 0: normal
+- extra bit = 1: squished
 
-### Triple Ball 'n' Chain
-
-Setting the extra bit on three rotating gray platforms sprite will spawn it as a triple ball 'n' chain.
-
-**3 Platforms on Chains (sprite E0)**
-- Extra bit = 0: normal, grey platforms
-- Extra bit = 1: spike ball
-
-### Monty Moles, Hammer Bros and Dry Bones behaviour
-
-Yoshi's island submap-specific behavior has been removed from Monty Moles, Hammer Bros and Dry Bones, which can be re-enabled by setting the extra bit
-
-
-**Monty Moles (sprites 4D,4E)**
-- Extra bit = 0: fast digging
-- Extra bit = 1: slow digging
-
-**Hammer Bro (sprite 9B)**
-- Extra bit = 0: unfrequent throwing
-- Extra bit = 1: frequent throwing
-
-**Dry Bones, stay on ledge (sprite 32)**
-- Extra bit = 0: throws bones
-- Extra bit = 1: doesn't throw bones
+Growing Pipe
+- extra bit = 0: normal
+- extra bit = 1: exit-enabled
