@@ -11,7 +11,6 @@ A number of custom blocks have been included in the baserom:
  - Block that kills the player (even on yoshi), is passable for sprites and kills on wall running.
  - Block that removes any powerup or item from Mario as well as flight state
  - A Donut Lift, which will fall shortly after being stepped on.
- - A Donut Lift, which will fall shortly after being stepped on.
  - A ledge that is climbable.
  - Block with infinite supply of throwblocks.
  - A block that acts like a mid-air suspended Spiny.
