@@ -134,7 +134,7 @@ The Romhack Races baserom comes with a significant number of patches to the base
     * allows the status bar to be toggled via FreeRAM instead of patched out globally
 
 ## Enhancements
-Double Bounce Shell Palette
+- Double Bounce Shell Palette
     * used to display the double bounce shell as grey in-game to distinguish it from the normal green shell
 - [Monty Mole, Hammer Bro and Dry Bone Behavior on Extra Bit](https://smwc.me/s/30450)
     * these three sprite typically have a sub-map specific behaviour in vanilla, this patch changes that to be enabled by extra bit instead
