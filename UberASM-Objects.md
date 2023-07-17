@@ -9,7 +9,7 @@ Note: These custom objects will look garbled in Lunar Magic and appear as "null"
 
 ## Available Objects
 
-**98: Toggle Statusbar** - Completely hide the in game statusbar. Also enables a sprite item box.
+**98: Toggle Statusbar** - Completely hide the in game statusbar.
 
 **99: Toggle Screen Scroll** - Enable scrolling the screen with L or R.
 
