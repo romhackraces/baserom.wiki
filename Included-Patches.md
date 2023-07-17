@@ -159,7 +159,7 @@ Double Bounce Shell Palette
 
 ## Tweaks
 
-Many minor fixes or edits have been made to the base game via [hex edits](https://github.com/romhackraces/baserom/blob/main/Asar/Tweaks.asm).
+Many minor fixes or edits have been made to the base game via [hex edits](https://github.com/romhackraces/baserom/blob/main/Tools/Asar/Tweaks.asm).
 
 ### Gameplay Changes
 
