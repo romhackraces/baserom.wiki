@@ -156,3 +156,49 @@ Double Bounce Shell Palette
     * patch to allow spinies to be placed on the ceiling
 - [Triple Ball 'n' Chain](https://smwc.me/s/19256)
     * enhances the triple grey platform sprite to be a triple ball n' chain when the extra bit is set
+
+## Tweaks
+
+Many minor fixes or edits have been made to the base game via [hex edits](https://github.com/romhackraces/baserom/blob/main/Asar/Tweaks.asm).
+
+### Gameplay Changes
+
+Some minor changes have been made to the game to optimize it for building Kaizo levels:
+
+- Doors have been edited to have larger enterable region (similar to the boss door).
+- Mario-Sprite interaction has been patched to be every frame (colloquially known as the "Frame Rules" patch).
+- Bob-Omb explosions now interact with Mario and other sprites every frame
+- the rescue message when Yoshi hatches from an egg has been removed
+- the bridge will no longer break in the Reznor fight
+- the framerule on yellow koopa jumping has been removed
+- Horizontal pipes now have an exit sound.
+- RNG has been removed from jumping fireballs/podobos
+- the timeout on the intro message has been shortened
+- Mario won't shoot fireballs while spin jumping
+
+### Fixed Bugs & Glitches
+
+A number of bugs and glitches have been patched out of the original game so they will not impact your levels:
+
+- Yoshi stomp hitbox will no longer wrap the screen
+- horizontal pipes now make an exit sound
+- music won't disappear overworld when boss defeated
+- game will no longer crash if trying to stop layer 3 smash with generator D2
+- an issue where ? block sprites are immune to fire has been fixed
+- beating a boss in sublevel 18 will no longer glitch Yoshi and stop Mario from walking past a goal tape
+- a bug where the message box closing removes sprite tiles has been fixed
+
+### Visual Changes & Fixes
+
+Several minor visual problems and oversights in the vanilla game have been fixed or corrected:
+- the chuck arm's palette has been fixed
+- dolphin tails will no longer appear when they are vertically off screen
+- the backwards end tile on the turn block bridge sprites have been corrected
+- the palette error on the "S" of MARIO START has been corrected
+- Wendy's bow animation has been fixed
+- the Swooper ceiling and dead Swooper graphics have been fixed
+- an incorrect tile in the keyhole iris effect has been fixed
+- the Erase Game darkening has been removed
+- the incorrect tile color in the layer 3 cave background has been fixed
+- magikoopa's palette cycle has been corrected
+- a number of bugs when using HDMA have be fixed
