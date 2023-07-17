@@ -2,6 +2,8 @@
 
 If you are creating a level for us, or are interested in doing so in the future, please read the following information about our standards, playtesting process and collaboration efforts. Additionally, please refrain from using your level to explicitly promote upcoming hacking or other creative works outside of the weekly race level.
 
+**Levels do not need to use the provided baserom**
+
 ## Disclaimer
 
 By submitting your level to Romhack Races, you are giving us permission to feature your level in any potential compilation hack, best-of video, or other creative work that would be made by the Romhack Races team. In all instances, you would be credited as the creator of your level.
@@ -25,6 +27,6 @@ Ideally, we aim to have your level finalized and ready to go at least 24 hours p
 
 ## Submitting Your Level
 
-When playtesting is complete, please make patch of your level using Flips that you can send to us for distribution. If you are intending to make your level available for any future would-be Romhack Races compilation hack, beyond your level patch, please take any customizations you have made to your level (music, blocks, sprites, uberASM, etc.) and package them in a ZIP file once the level is finalized. 
+When playtesting is complete, please make patch of your level using Flips that you can send to us for distribution. ~~If you are intending to make your level available for any future would-be Romhack Races compilation hack, beyond your level patch, please take any customizations you have made to your level (music, blocks, sprites, uberASM, etc.) and package them in a ZIP file once the level is finalized.~~ Plans for compilations have been discontinued.
 
 If you have any questions about the playtesting process, please ask within the playtesting server.
