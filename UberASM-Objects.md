@@ -23,6 +23,10 @@ Note: These custom objects will look garbled in Lunar Magic and appear as "null"
 
 **9E: Enable 8-frame Cape Float** - Enable waiting 8 frames after the input is registered to adjust Mario's falling speed with cape.
 
+**9F: Enable Vanilla Cape Turnaround** - Disable the consistency patch that makes cape turnaround guaranteed.
+
+**A0: Enable Block Duplication** - Sets a flag to disable the patch that prevents block duplication.
+
 **B0: Instant Retry** - Make the retry skip using prompt and restart instantly after dying.
 
 **B1: Prompt Retry** - Set the retry system to use a prompt that says "Retry" in the middle of the screen.
