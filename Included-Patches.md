@@ -20,7 +20,7 @@ The Romhack Races baserom comes with a significant number of patches to the base
 - [Item Box Mushroom Priority Fix](https://smwc.me/s/18320)
     * changes the Mushroom to be a lower priority sprite in the item box, not overriding a reserve Flower
 - [Layer 2+3 Wallrun Triangle Fix](https://smwc.me/s/21413)
-    * enabled the wall run triangle to be used on Layer 2
+    * enables the wall run triangle to be used on Layer 2
 - [Line Guide Acts-Like Fix](https://smwc.me/s/23847)
     * allows you to use the line guide tiles outside of the Rope graphics header
 - [No Sprite Interaction Fix](https://smwc.me/s/19222)
