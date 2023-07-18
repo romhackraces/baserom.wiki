@@ -4,9 +4,9 @@ The Romhack Races baserom comes with a significant number of patches to the base
 - [$13FB Game Crash Fix](https://smwc.me/s/18319)
     * this fixes a crash that occurs during sprite collision, notably when collecting a fire flower and eating a berry on Yoshi
 - [Block Duplication Fix](https://smwc.me/s/18413)
-    * patches out the ability to use a thrown sprite to duplicate a block; the baserom has modified this patch to make this toggleable via FreeRAM
+    * patches out the ability to use a held sprite to duplicate a block; the baserom has modified this patch to make this toggleable via FreeRAM
 - [Bounce Blocks Death Fix](https://smwc.me/s/25647)
-    * fixes an issue where Mario can trigger blocks when dying
+    * fixes an issue where Mario can trigger blocks that have a bounce sprite when dying
 - [Cape Layer 2 Position Fix](https://smwc.me/s/12328)
     * fixes an issue with the Capespin hitbox persisting if the game is frozen, e.g. during power-up/down, etc.
 - [Cluster Boo Ducking Fix](https://smwc.me/s/11618)
